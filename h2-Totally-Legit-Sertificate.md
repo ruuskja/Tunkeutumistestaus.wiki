@@ -1,10 +1,10 @@
-## x) **Lue ja tiivistä. (Tässä x-alakohdassa ei tarvitse tehdä testejä tietokoneella, vain lukeminen tai kuunteleminen ja tiivistelmä riittää. Tiivistämiseen riittää muutama ranskalainen viiva.)**
-**PortSwigger: [SQL injection](https://portswigger.net/web-security/sql-injection)**
-**PortSwigger: [Cross-site scripting](https://portswigger.net/web-security/cross-site-scripting)**
+## x) **Lue ja tiivistä. (Tässä x-alakohdassa ei tarvitse tehdä testejä tietokoneella, vain lukeminen tai kuunteleminen ja tiivistelmä riittää. Tiivistämiseen riittää muutama ranskalainen viiva.)
+* PortSwigger: [SQL injection](https://portswigger.net/web-security/sql-injection)
+* PortSwigger: [Cross-site scripting](https://portswigger.net/web-security/cross-site-scripting)
 
-### *** SQL injection:**
+###  PortSwigger: SQL injection:
 
-### *** Cross-site scripting:**
+###  PoertSwigger: Cross-site scripting:
 
 ## **a) ZAP! Asenna ZAP välimiesproxy ja näytä, että pystyt sieppaamaan liikennettä selaimesta.**
 
@@ -53,7 +53,7 @@ Kun rekisteröinti on tehty, ollaan sisällä WebGoatissa.
 
 ## **e) Vauvavuohi. Ratkaise WebGoatista tehtävät "HTTP Basics" ja "Developer tools". Katso vinkit alta.**
 
-## **) SELECT * FROM student. Ratkaise [SQLZoo:sta](https://sqlzoo.net/wiki/SQL_Tutorial): 0 SELECT basics, 2 SELECT from World kohdat 1-5.**
+## **f) SELECT * FROM student. Ratkaise [SQLZoo:sta](https://sqlzoo.net/wiki/SQL_Tutorial): 0 SELECT basics, 2 SELECT from World kohdat 1-5.**
 
 ## **g) Ratkaise WebGoatista*:**
 * A1 Injection (intro)
