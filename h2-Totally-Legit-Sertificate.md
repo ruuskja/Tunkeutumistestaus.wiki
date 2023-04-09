@@ -1,4 +1,16 @@
-## d) Vuohi. Asenna WebGoat ja kokeile että pääset kirjautumaan sisään.
+## x) **Lue ja tiivistä. (Tässä x-alakohdassa ei tarvitse tehdä testejä tietokoneella, vain lukeminen tai kuunteleminen ja tiivistelmä riittää. Tiivistämiseen riittää muutama ranskalainen viiva.)**
+**PortSwigger: [SQL injection](https://portswigger.net/web-security/sql-injection)**
+**PortSwigger: [Cross-site scripting](https://portswigger.net/web-security/cross-site-scripting)**
+
+### **SQL injection:**
+
+### **Cross-site scripting:**
+
+## **a) ZAP! Asenna ZAP välimiesproxy ja näytä, että pystyt sieppaamaan liikennettä selaimesta.**
+
+
+
+**## d) Vuohi. Asenna WebGoat ja kokeile että pääset kirjautumaan sisään.**
 
 Asensin WebGoatin Kaliin näillä Teron ohjeilla: https://terokarvinen.com/2020/install-webgoat-web-pentest-practice-target/
 
