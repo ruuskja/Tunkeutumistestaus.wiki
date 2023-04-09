@@ -30,3 +30,12 @@ Seuraavaksi avataan Firefox ja avataan osoite: http://localhost:8080/WebGoat/
 ![image](https://user-images.githubusercontent.com/22190595/230765392-b85ec4d2-fd24-418f-a6bd-10aca86c6f78.png)
 
 Sitten vielä rekisteröinti ja asennus on valmis.
+
+![image](https://user-images.githubusercontent.com/22190595/230782458-6bd85383-542b-4e43-aa63-6875409b5a2e.png)
+
+Kun rekisteröinti on tehty, ollaan sisällä WebGoatissa.
+
+![image](https://user-images.githubusercontent.com/22190595/230782581-a79f92bc-8aed-4333-9da3-e63678a6fb18.png)
+
+
+
