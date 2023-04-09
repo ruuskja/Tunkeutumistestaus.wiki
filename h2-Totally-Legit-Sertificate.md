@@ -2,15 +2,17 @@
 **PortSwigger: [SQL injection](https://portswigger.net/web-security/sql-injection)**
 **PortSwigger: [Cross-site scripting](https://portswigger.net/web-security/cross-site-scripting)**
 
-### **SQL injection:**
+### *** SQL injection:**
 
-### **Cross-site scripting:**
+### *** Cross-site scripting:**
 
 ## **a) ZAP! Asenna ZAP välimiesproxy ja näytä, että pystyt sieppaamaan liikennettä selaimesta.**
 
+## **b)Totally Legit Sertificate. Asenna ZAP:n generoima CA-sertifikaatti selaimeen ja osoita testillä, että pystyt sieppaamaan HTTPS-salakirjoitettua liikennettä.**
 
+## **c) Intercept. Pysäytä hakupyyntö, muokkaa sitä ja päästä se palvelimelle.**
 
-**## d) Vuohi. Asenna WebGoat ja kokeile että pääset kirjautumaan sisään.**
+## **d) Vuohi. Asenna WebGoat ja kokeile että pääset kirjautumaan sisään.**
 
 Asensin WebGoatin Kaliin näillä Teron ohjeilla: https://terokarvinen.com/2020/install-webgoat-web-pentest-practice-target/
 
@@ -49,5 +51,13 @@ Kun rekisteröinti on tehty, ollaan sisällä WebGoatissa.
 
 ![image](https://user-images.githubusercontent.com/22190595/230782581-a79f92bc-8aed-4333-9da3-e63678a6fb18.png)
 
+## **e) Vauvavuohi. Ratkaise WebGoatista tehtävät "HTTP Basics" ja "Developer tools". Katso vinkit alta.**
+
+## **) SELECT * FROM student. Ratkaise [SQLZoo:sta](https://sqlzoo.net/wiki/SQL_Tutorial): 0 SELECT basics, 2 SELECT from World kohdat 1-5.**
+
+## **g) Ratkaise WebGoatista*:**
+* A1 Injection (intro)
+* A2 Broken authentication:
+ - Authentication bypasses: 2 2FA Password Reset
 
 
