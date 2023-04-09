@@ -3,4 +3,30 @@
 Asensin WebGoatin Kaliin näillä Teron ohjeilla: https://terokarvinen.com/2020/install-webgoat-web-pentest-practice-target/
 
 Kirjauduin sisään ja varmistin että koneessa on yhteys internettiin pingaamalla Googlen DNS palvelimen IP-osoitetta 8.8.8.8.
+
 ![image](https://user-images.githubusercontent.com/22190595/230763449-9b6a627e-1f0d-4e8a-8d18-b36bb6cd3f1a.png)
+
+Seuraavaksi asensin Javan sekä muita hyödyllisiä ohjelmia.
+
+$ sudo apt-get update
+$ sudo apt-get -y install openjdk-11-jre ufw wget bash-completion
+
+Sitten laitoin palomuurin päälle:
+
+$ sudo ufw enable
+
+![image](https://user-images.githubusercontent.com/22190595/230764577-2215d782-ae68-4df6-8aa2-8252f9f385e9.png)
+
+Tämän jälkeen latasin Webgoat 8 osoitteesta: https://terokarvinen.com/2020/install-webgoat-web-pentest-practice-target/webgoat-server-8.0.0.M26.jar
+
+$ wget https://terokarvinen.com/2020/install-webgoat-web-pentest-practice-target/webgoat-server-8.0.0.M26.jar
+
+![image](https://user-images.githubusercontent.com/22190595/230764845-e50d90a3-8fc1-48aa-b3eb-d4ad227526f2.png)
+
+$ java -jar webgoat-server-8.0.0.M26.jar
+
+Seuraavaksi avataan Firefox ja avataan osoite: http://localhost:8080/WebGoat/
+
+![image](https://user-images.githubusercontent.com/22190595/230765392-b85ec4d2-fd24-418f-a6bd-10aca86c6f78.png)
+
+Sitten vielä rekisteröinti ja asennus on valmis.
