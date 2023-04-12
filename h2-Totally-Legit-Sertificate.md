@@ -4,7 +4,29 @@
 
 ###  PortSwigger: SQL injection:
 
+Mitä on SQL injektio?
+
+Mikä vaikutus on onnistuneella SQL injektio hyökkäyksellä?
+
+*
+
+Miten havaita SQL injektio haavoittuvuudet
+
+Miten estää SQL injektio
+
 ###  PoertSwigger: Cross-site scripting:
+
+Mitä on Cross-site scripting?
+
+Minkä tyyppisiä hyökkäyksiä on?
+
+Mihin sitä voi käyttää?
+
+Haavoittuvuuden vaikutukset?
+
+Miten löytää haavoittuvuudet?
+
+Miten estää höykkäykset?
 
 ## **a) ZAP! Asenna ZAP välimiesproxy ja näytä, että pystyt sieppaamaan liikennettä selaimesta.**
 
