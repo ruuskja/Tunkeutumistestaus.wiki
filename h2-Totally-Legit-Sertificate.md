@@ -6,17 +6,34 @@
 
 Mitä on SQL injektio?
 
+- SQL injektio on web haavoittuvuus, joka sallii hyökkääjän muuttavan SQL kyselyjä joita sovellus tekee tietokantaansa.
+- Se sallii hyökkääjän nähdä tietoa jota sovelluksen käyttäjä ei normaalisti näe ja joskus jopa muuttaa tai poistaa sitä.
+- Joskun hyökkääjä voi jopa päästä tunkeutumaan palvelimelle missä sovellus pyörii.
+
 Mikä vaikutus on onnistuneella SQL injektio hyökkäyksellä?
 
-*
+- Onnistuessaan hyökkääjä voi päästä käsiksi esim. salasanoihin ja muihin sensitiivisiin tietoihin.
+- Monet viime vuosina julkisuudessa olleista hyökkäyksistä ovat olleet SQL injektioita. 
+
+Esimerkkejä SQL injektiosta
+
+- Voidaan muutella hakua ja saada haettua ???
 
 Miten havaita SQL injektio haavoittuvuudet
 
+- Suuren osan SQL haavoittuvuuksista löytää käyttämällä esim. Burbn Web haavoittuvuus skanneria
+- Haavoittuvuuksia voi myös etsiä manuaalisesti testaamalla systemaattisesti sovellusta.
+
 Miten estää SQL injektio
+
+- SQL injektioita voidaa estää tehokkaasit parametrisoimalla kyselyjä.
+- Sovelluksen ei pidä koskaa luottaa käyttäjän syötteisiin.
 
 ###  PoertSwigger: Cross-site scripting:
 
 Mitä on Cross-site scripting?
+
+Cross-site scriptingillä (XSS) tarkoitetaan Web haavoittuvuutta joka mahdollistaa hyökkääjän
 
 Minkä tyyppisiä hyökkäyksiä on?
 
@@ -74,6 +91,14 @@ Kun rekisteröinti on tehty, ollaan sisällä WebGoatissa.
 ![image](https://user-images.githubusercontent.com/22190595/230782581-a79f92bc-8aed-4333-9da3-e63678a6fb18.png)
 
 ## **e) Vauvavuohi. Ratkaise WebGoatista tehtävät "HTTP Basics" ja "Developer tools". Katso vinkit alta.**
+
+**HTTP Basics:**
+
+-WebGoat käytti HTTP komentoa POST
+-"What is the magic number:" tätä kysymystä en ymmärtänyt
+![image](https://user-images.githubusercontent.com/22190595/232088610-3d50e8ec-a2bb-4e2a-8f7e-4345af78aad7.png)
+
+**Developer Tools:**
 
 ## **f) SELECT * FROM student. Ratkaise [SQLZoo:sta](https://sqlzoo.net/wiki/SQL_Tutorial): 0 SELECT basics, 2 SELECT from World kohdat 1-5.**
 
