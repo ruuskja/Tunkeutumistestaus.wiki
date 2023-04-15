@@ -33,17 +33,27 @@ Miten estää SQL injektio
 
 Mitä on Cross-site scripting?
 
-Cross-site scriptingillä (XSS) tarkoitetaan Web haavoittuvuutta joka mahdollistaa hyökkääjän
+- Cross-site scriptingillä (XSS) tarkoitetaan Web haavoittuvuutta joka mahdollistaa hyökkääjän esiintyvän uhrina. Hyökkäys tapahtuu siten että hyökkääjä muokkaa haavoittuvaa webbisivua siten että se lähettää haitallista javasscript koodia uhrin koneelle.
 
 Minkä tyyppisiä hyökkäyksiä on?
 
+- on pääosin kolmen tyyppisiä hyökkäyksiä
+  - Reflected XSS, haitallinen koodi tulee HTTP requestissa
+  - Stored XSS, haitallinen koodi tulee webbisivun tietokannasta
+  - DOM-based XSS, missä haavoittuvuus sijaitsee asiakaspuolen koodissa.
+
 Mihin sitä voi käyttää?
 
-Haavoittuvuuden vaikutukset?
+- Hyökkääjä voi tekeytyä uhriksi
+- Voi suorittaa toimintoja joita käyttäjä voisi
+- Lukea kaikkea dataa mihin käyttäjällä on oikeus
+- Siepata käyttäjän crendentiaalit
+- Muuttaa sivuston ulkonäköä
+- upottaa troijalainen sivustolle
 
 Miten löytää haavoittuvuudet?
 
-Miten estää höykkäykset?
+- Haavoittuvuudet voi löytää helposti käyttämällä esim. Burp Suiten web haavoittuvuus skanneria tai manuaalisesti testaamalla.
 
 ## **a) ZAP! Asenna ZAP välimiesproxy ja näytä, että pystyt sieppaamaan liikennettä selaimesta.**
 
@@ -67,9 +77,48 @@ Asennuksen jälkeen lisätää ZAP proxyksi.
 
 
 
-**Liikenteen sieppaus
+**Liikenteen sieppaus**
+
+Laitetaan Foxyproxysta ZAP proxy päälle ja avataan websivu. Firefox varoittaa koska emme ole vielä asentaneet sertifkaattia.
+
+<img width="1401" alt="image" src="https://user-images.githubusercontent.com/22190595/232235488-d4522467-70ba-4e39-8144-937e209e7ddf.png">
+
+Valitaan **Advanced** ja **Accept the Risk and Continue**
+
+<img width="971" alt="image" src="https://user-images.githubusercontent.com/22190595/232235554-96843331-92cc-4f6a-8e2e-b644c4193948.png">
+
+Sivusto näkyy nyt ZAPissa Sites alla:
+
+<img width="1117" alt="image" src="https://user-images.githubusercontent.com/22190595/232235681-84d198e7-7250-42a2-8f19-218edac214e3.png">
+
 
 ## **b)Totally Legit Sertificate. Asenna ZAP:n generoima CA-sertifikaatti selaimeen ja osoita testillä, että pystyt sieppaamaan HTTPS-salakirjoitettua liikennettä.**
+
+Asennetaan ZAP:n CA-sertifikaatti selaimeen seuraavasti. Avataan ZAP, valitaan **Tools** ja sieltä **Options**
+
+<img width="930" alt="image" src="https://user-images.githubusercontent.com/22190595/232246911-6ee5c78d-3d36-4c3a-b51b-2e1c8230067d.png">
+
+Sitten laajennetaan **Network** kohta ja valitaan **Server Certificates**
+
+<img width="817" alt="image" src="https://user-images.githubusercontent.com/22190595/232246975-143f9eb2-c615-4760-ab98-0378190bb125.png">
+
+Valitaan **Save** ja tallennetaan sertifikaatti esim. **Documents** kansioon.
+
+<img width="864" alt="image" src="https://user-images.githubusercontent.com/22190595/232247068-c8143ba5-778e-4c90-9367-92f70d825cb0.png">
+
+Sitten mennään Firefoxin Asetuksiin **Settings -> Privacy & Security -> Certificates -> View Certificates...**
+
+<img width="1140" alt="image" src="https://user-images.githubusercontent.com/22190595/232247301-42345203-3f00-43fb-81b1-2a0118e690ec.png">
+
+Valitaan **Import...** Valitaan äsken tallennettu sertifikaatti ja lisätään täppä kohtaan **Trust this CA to indentify websites.** ja **Ok**
+
+<img width="814" alt="image" src="https://user-images.githubusercontent.com/22190595/232247410-2d1fb17c-0a57-42ac-b2c4-b3f0997e93a9.png">
+
+Lisätty sertifikaatti näkyy nyt **People** välilehdellä.
+
+<img width="812" alt="image" src="https://user-images.githubusercontent.com/22190595/232247469-a64654c5-595b-4da2-ad46-9afd0282da42.png">
+
+Ladataan äskeinen sivu uudestaan Firefoxilla, mutta näyttää siltä että liikenne on edelleen http:tä?
 
 ## **c) Intercept. Pysäytä hakupyyntö, muokkaa sitä ja päästä se palvelimelle.**
 
@@ -175,7 +224,31 @@ Muokattiin hakua niin että "=" korvattiin ">=" merkillä ja numeroarvo muutetti
 
 ## **g) Ratkaise WebGoatista*:**
 * A1 Injection (intro)
+
+<img width="562" alt="image" src="https://user-images.githubusercontent.com/22190595/232249053-8e1e020c-ddda-48d4-bb8b-06816afcb44a.png">
+
+![image](https://user-images.githubusercontent.com/22190595/232249614-f89a0576-a301-4d15-8bda-673eae6568ab.png)
+
+![image](https://user-images.githubusercontent.com/22190595/232249844-90938f0a-eafa-4ed0-94bc-2bfbea7b1c11.png)
+
+![image](https://user-images.githubusercontent.com/22190595/232249945-a4651f7f-ed53-419e-87d2-684e2b38d3bf.png)
+
+![image](https://user-images.githubusercontent.com/22190595/232250490-caf62a7f-b528-4eb6-828f-2dc8849bc9f7.png)
+
+Tehtäväviä 10-13 en saanut ratkaistua
+
 * A2 Broken authentication:
  - Authentication bypasses: 2 2FA Password Reset
+* A3 Sensitive data exposure
+ - Insecure Login: 2 Let's try
+ En osannut
+* A7 Cross Site Scripting (XSS): Cross site scripting
+ - 2 What is XSS?
+ - 7 Try It! Reflected XSS
+
+* A8:2013 Request Forgeries
+ - Cross-Site Request Forgeries
+   - 3 "Basic Get CSRF Exercise"
+   - 4 "Post a review on someone else's behalf"
 
 
