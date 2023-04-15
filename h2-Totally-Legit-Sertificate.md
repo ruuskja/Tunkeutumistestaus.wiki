@@ -100,6 +100,18 @@ Kun rekisteröinti on tehty, ollaan sisällä WebGoatissa.
 
 **Developer Tools:**
 
+Using the console
+
+![image](https://user-images.githubusercontent.com/22190595/232200936-d0ee0396-b9bd-41d6-b2d7-9cebffebdb60.png)
+
+Working with the Network tab
+-WebGoatin harjoitukset on tehty chromelle, mutta käytän Kaliin asennettua Firefoxia jonka Developer toolsit ovat erillaiset ainakin näkymältään. Löysin oikean vastauksen käyttäen hakutoimintoa ja hakusanana "networkNum"
+
+![image](https://user-images.githubusercontent.com/22190595/232201647-3a52d41a-8c76-4a34-8a6e-192e78523502.png)
+
+
+
+
 ## **f) SELECT * FROM student. Ratkaise [SQLZoo:sta](https://sqlzoo.net/wiki/SQL_Tutorial): 0 SELECT basics, 2 SELECT from World kohdat 1-5.**
 
 ## **g) Ratkaise WebGoatista*:**
