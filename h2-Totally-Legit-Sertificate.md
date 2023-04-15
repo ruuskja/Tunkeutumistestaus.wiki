@@ -47,6 +47,28 @@ Miten estää höykkäykset?
 
 ## **a) ZAP! Asenna ZAP välimiesproxy ja näytä, että pystyt sieppaamaan liikennettä selaimesta.**
 
+**ZAP asennus**
+
+Asensin ZAPin Kaliin näillä ohjeilla (https://www.kali.org/tools/zaproxy/)
+
+$ sudo apt install zaproxy
+
+<img width="762" alt="image" src="https://user-images.githubusercontent.com/22190595/232232545-1980fb8e-dcc9-486a-82d1-cbece50f6bb3.png">
+
+**ZAPin käyttäminen**
+
+Zapin käyttäminen on helpointa kun ensin asennetaan Firefoxiin FoxyProxy lisäosa jonka avulla proxyn vaihtaminen käy helposti.
+
+<img width="944" alt="image" src="https://user-images.githubusercontent.com/22190595/232234057-7d1f82e9-f035-4cc3-a0c7-4cb50ccbce88.png">
+
+Asennuksen jälkeen lisätää ZAP proxyksi.
+
+<img width="917" alt="image" src="https://user-images.githubusercontent.com/22190595/232232736-094e7a53-ffd8-4525-880d-db420cd645dd.png">
+
+
+
+**Liikenteen sieppaus
+
 ## **b)Totally Legit Sertificate. Asenna ZAP:n generoima CA-sertifikaatti selaimeen ja osoita testillä, että pystyt sieppaamaan HTTPS-salakirjoitettua liikennettä.**
 
 ## **c) Intercept. Pysäytä hakupyyntö, muokkaa sitä ja päästä se palvelimelle.**
