@@ -114,6 +114,43 @@ Working with the Network tab
 
 ## **f) SELECT * FROM student. Ratkaise [SQLZoo:sta](https://sqlzoo.net/wiki/SQL_Tutorial): 0 SELECT basics, 2 SELECT from World kohdat 1-5.**
 
+**0 SELECT basics**
+
+1. 
+<img width="803" alt="image" src="https://user-images.githubusercontent.com/22190595/232202349-2ec6239f-5ac8-4a7e-9287-294a3521acab.png">
+
+2.
+<img width="810" alt="image" src="https://user-images.githubusercontent.com/22190595/232202447-2b3c2622-fef3-4e20-9e7d-ad646679ad68.png">
+
+3.
+<img width="807" alt="image" src="https://user-images.githubusercontent.com/22190595/232202479-4f1130ac-2654-4a72-b112-99ff2721c49b.png">
+
+
+**2 SELECT from World**
+
+**1.**
+<img width="1084" alt="image" src="https://user-images.githubusercontent.com/22190595/232202620-f381624e-6a6d-4555-8830-47fdccf0b84c.png">
+
+**2.**
+Muokattiin hakua niin että "=" korvattiin ">=" merkillä ja numeroarvo muutettiin luvuksi 200000000, jolloin saatiin haettua maat joiden asukasluku on yli 200 miljoonaa.
+
+<img width="859" alt="image" src="https://user-images.githubusercontent.com/22190595/232202699-b3579d68-e7be-44a1-a30c-cadd5c90090f.png">
+
+**3.**
+
+<img width="903" alt="image" src="https://user-images.githubusercontent.com/22190595/232203034-5ade6993-eb14-4a31-a6f5-276c397525e8.png">
+
+**4.**
+
+![image](https://user-images.githubusercontent.com/22190595/232203219-082e8773-57fa-42b9-82a4-3c296e48d0d1.png)
+
+
+**5.**
+
+![image](https://user-images.githubusercontent.com/22190595/232203450-328c643f-3525-43a8-8e2f-60220387cf3c.png)
+
+
+
 ## **g) Ratkaise WebGoatista*:**
 * A1 Injection (intro)
 * A2 Broken authentication:
