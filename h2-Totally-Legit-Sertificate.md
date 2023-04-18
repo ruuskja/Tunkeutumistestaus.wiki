@@ -235,6 +235,20 @@ Muokattiin hakua niin että "=" korvattiin ">=" merkillä ja numeroarvo muutetti
 
 ![image](https://user-images.githubusercontent.com/22190595/232250490-caf62a7f-b528-4eb6-828f-2dc8849bc9f7.png)
 
+# Täydennys 18.4.2023:
+
+SQL Injection (intro)
+
+Kohta 7:
+
+Testailin erillaisi SQL injektioita esimerkin mukaan
+
+* Smith' OR '1' = '1
+* Smith' OR 1 = 1; --
+* Smith'; DROP TABLE users; TRUNCATE audit_log; -- (komentoja ketjuttamalla poistaa 'users' taulun ja tyhjentää 'audit_log' taulun
+
+![image](https://user-images.githubusercontent.com/22190595/232775110-9959aae7-eb9a-4cb4-ac79-4ca1194b8c03.png)
+
 Tehtäväviä 10-13 en saanut ratkaistua
 
 * A2 Broken authentication:
