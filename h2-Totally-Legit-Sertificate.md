@@ -119,6 +119,10 @@ Lisätty sertifikaatti näkyy nyt **People** välilehdellä.
 <img width="812" alt="image" src="https://user-images.githubusercontent.com/22190595/232247469-a64654c5-595b-4da2-ad46-9afd0282da42.png">
 
 Ladataan äskeinen sivu uudestaan Firefoxilla, mutta näyttää siltä että liikenne on edelleen http:tä?
+KORJAUS 19.4.2023 Tuo johtui siitä että kyseyinen sivu oli httptä, kun tajusin myöhemmin kokeilla https sivua se toimi:
+
+![image](https://user-images.githubusercontent.com/22190595/233047460-43a1ee9d-f98b-4de1-b136-45449c776a10.png)
+
 
 ## **c) Intercept. Pysäytä hakupyyntö, muokkaa sitä ja päästä se palvelimelle.**
 
@@ -249,10 +253,127 @@ Testailin erillaisi SQL injektioita esimerkin mukaan
 
 ![image](https://user-images.githubusercontent.com/22190595/232775110-9959aae7-eb9a-4cb4-ac79-4ca1194b8c03.png)
 
-Tehtäväviä 10-13 en saanut ratkaistua
+# Täydennys 19.4.2023:
+
+
+![image](https://user-images.githubusercontent.com/22190595/233046337-d9f73551-7c29-4a56-8685-43234142dedf.png)
+
+
+SQL Injection (intro)
+
+Kohta 11:
+
+![image](https://user-images.githubusercontent.com/22190595/232991569-af476dec-fae6-4a3c-8baa-f64292e52b49.png)
+
+Tehtävässä pitää hakea employees taulusta kaikki tiedot.
+
+Yritin ratkaista tehtävän ensin seuraavalla syötteellä:
+
+**Emplyee Name** Smith
+**Authentication TAN** OR 1=1
+
+Tuloksena virheilmoitus:
+
+![image](https://user-images.githubusercontent.com/22190595/232999343-c7dddb6e-be7e-4edb-98d2-ec2acb63526f.png)
+
+
+Seuraavaksi kokeilin muuttaa jäkimmäisen syötteen muotoon:
+
+**Authenticatio TAN** OR '1'='1'
+
+Se taas antoi virheilmoitukseksi:
+
+![image](https://user-images.githubusercontent.com/22190595/232999952-24ada744-a61d-4bbf-8453-fad0bae0a0e7.png)
+
+Sitten kokeilin vielä tätä:
+
+![image](https://user-images.githubusercontent.com/22190595/233000740-1eb832a0-bb81-49b6-962a-8ba542740066.png)
+
+Kun en tehtävä ei tuntunut ratkeavan katsoin ratkaisun Santun Blogista: https://santtuhurri.wordpress.com/tunkeutumistestaus-harjoitukset/
+
+Selvisi että oikea ratkaisu oli seuraava syöte:
+
+**Employee Name:** Smith
+**Authentication TAN:** ' OR '1' = '1
+
+![image](https://user-images.githubusercontent.com/22190595/233004393-5377d2ef-4709-4b46-8828-e984955d7ee0.png)
+
+**Kohta 12:**
+
+![image](https://user-images.githubusercontent.com/22190595/233004783-5e4141eb-4fc7-45c7-be84-f0e86d57b8ce.png)
+
+Tehtävässä piti muuttaa käyttäjän John Smith SALARY taulun arvoa isommaksi kuin muilla käyttämällä hyväksi komentojen ketjutusta:
+
+Yritin ensin seuraavaa:
+Smith
+3SL99A ; UPDATE employees SET salary = 85000 WHERE userid = 37648
+
+Mutta se ei tominut. Seuraavaksi muutin syötettä siten että jätin TAN numeron pois:
+Smith
+; UPDATE employees SET salary = 85000 WHERE userid = 37648
+
+Mutta kun sekään ei auttanut, katsoin vinkkiä Santulta ja sain tehtävän ratkaistua.
+ 
+Smith
+'; UPDATE employees SET salary = '85000' WHERE userid = '37648
+
+![image](https://user-images.githubusercontent.com/22190595/233010291-5d63c59a-be67-49e6-8674-6858a55a6e90.png)
+
+Eli olin oikeilla jäljillä, mutta minulta puutui noi heittomerkit.
+
+**Kohta 13:**
+
+![image](https://user-images.githubusercontent.com/22190595/233011444-ad22b188-67ec-4ca3-812b-cdb0fc06e801.png)
+
+Tehtävässä pitää poistaa access_log taulu kokonaan. Kävin w3scoolin sivuilta (https://www.w3schools.com/sql/sql_drop_db.asp) muistelemassa SQL käskyjä, ja tuo pitäisi onnistua seuraavalla SQL lausekkeella DROP DATABASE access_log.
+
+Syötin seuraavan lausekkeen tehtävään:
+
+**; DROP DATABASE access_logs**
+ ![image](https://user-images.githubusercontent.com/22190595/233014281-4f6bb3c1-7258-4eb1-a5e6-927c7d7600c3.png)
+
+Se ei toiminut. Sitten muistelin että jossain olin nähnyt käytettävän DROP TABLE käskyä ja kokeilin sitä.
+
+**; DROP TABLE access_logs**
+
+Mutta sekään ei toiminut. Seuraavaksi katsoin vinkkiä Santulta ja huomasin että olin ollut lähellä ratkaisua, alusta puuttui ' ja lopusta -- merkit.
+
+**'; DROP TABLE access_logs --**
+
+![image](https://user-images.githubusercontent.com/22190595/233015648-d6a8145b-176c-47c9-9e2e-fdb6febe64ca.png)
+
+
 
 * A2 Broken authentication:
  - Authentication bypasses: 2 2FA Password Reset
+
+Harjoituksessa pitää pitää resetoida salasana turvakysymysten avulla, ilman että tietää kysymyksien vastauksia.
+
+Harjoituksessa pitää käyttää proxyä, joten laitoin FoxyProxystä ZAPin päälle ja latasin sivun uudelleen. Sitten painoin ZAPn työkaluvalikosta vihreää palloa, joka pysäyttää kaiken liikenteen.
+
+![image](https://user-images.githubusercontent.com/22190595/233035769-c4db8a24-ad22-40ca-811f-0b6c095bf8f3.png)
+
+Tämän jälkeen menin takaisin WebGoatin puolelle ja täytin lomakkeisiin tietoa.
+
+**Test**
+**Test1**
+
+![image](https://user-images.githubusercontent.com/22190595/233036197-553ae404-1b06-42c7-b88f-1c19ba02a594.png)
+Sitten menin Zappiin ja  yritin etsiä syöttettä sieltä, tässä kuitenkaan onnistumatta. Yritin ladata WebGoatin sivun uudelleen ja vaikutti siltä että se ei enää pystynyt lataamaan sivua uudelleen.
+
+![image](https://user-images.githubusercontent.com/22190595/233040327-6ee32ba3-c72e-419c-adf9-9c0b11437c36.png)
+
+Tässä vaiheessa käynnistin koneen (Kali VM) uudelleen. Vaikuttaa siltä että WebGoat on mennyt rikki.
+
+![image](https://user-images.githubusercontent.com/22190595/233048003-94d3bc7f-8b8e-4ff3-9889-1958eb4bec0a.png)
+
+Mietin voisiko tuo johtua Virtuaalikoneen aika asetuksista, ne olivat pielessä kun asensin WebGoatin ja korjasin ne myöhemmin.
+
+![image](https://user-images.githubusercontent.com/22190595/233059194-67c24d7d-40db-4b95-bd4b-2b53916e90b2.png)
+
+Tässä vaiheessa ajattelin asentaa WebGoatin toiselle virtuaalikoneelle, Teron ohjeiden mukaisesti. Asensin WebGoatin Debianille, mutta jostain syystä tämä toinen virtuaalikone oli eri verkossa kuin Kali. Kun sitten myöhemmin käynnistin isäntäkoneen uudelleen, lähti Kaliin asennettu WebGoat taas toimimaan. 
+
+
 * A3 Sensitive data exposure
  - Insecure Login: 2 Let's try
  En osannut
