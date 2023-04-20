@@ -388,7 +388,7 @@ Avasin ZAPin ja varmistin että se on valittuna proxyksi Firefoxissa. Tämän j�
 
 ![image](https://user-images.githubusercontent.com/22190595/233345875-8a531c9c-aa88-4862-b3ba-ea36313565b0.png)
 
-** A7 Cross Site Scripting (XSS): Cross site scripting **
+## A7 Cross Site Scripting (XSS): Cross site scripting
  * 2 What is XSS?
 
 <img width="1164" alt="image" src="https://user-images.githubusercontent.com/22190595/233364219-b30f1f70-3675-400c-9a39-cadf92e7cb2e.png">
