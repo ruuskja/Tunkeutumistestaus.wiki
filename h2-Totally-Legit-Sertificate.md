@@ -376,7 +376,12 @@ Tässä vaiheessa ajattelin asentaa WebGoatin toiselle virtuaalikoneelle, Teron 
 
 * A3 Sensitive data exposure
  - Insecure Login: 2 Let's try
- En osannut
+
+![image](https://user-images.githubusercontent.com/22190595/233344933-b136c142-298d-457e-8b00-9e71d0e7babf.png)
+
+![image](https://user-images.githubusercontent.com/22190595/233345875-8a531c9c-aa88-4862-b3ba-ea36313565b0.png)
+
+
 * A7 Cross Site Scripting (XSS): Cross site scripting
  - 2 What is XSS?
  - 7 Try It! Reflected XSS
