@@ -377,13 +377,23 @@ Tässä vaiheessa ajattelin asentaa WebGoatin toiselle virtuaalikoneelle, Teron 
 * A3 Sensitive data exposure
  - Insecure Login: 2 Let's try
 
+Harjoituksessa Webbisivu lähettää käyttäjätunnuksen ja salasanan selväkielisenä ja se pitää kaapata.
+
+Avasin CAPin ja varmistin että se on valittuna proxyksi Firefoxissa. Tämän jälkeen painoin tehtävän **Log in** nappia ja etsin Zapistä tunnus salasana paria ja löysinkin sen sieltä.
+
+**Tunnus: CaptainJack**
+**Salasana: BlackPearl**
+
 ![image](https://user-images.githubusercontent.com/22190595/233344933-b136c142-298d-457e-8b00-9e71d0e7babf.png)
 
 ![image](https://user-images.githubusercontent.com/22190595/233345875-8a531c9c-aa88-4862-b3ba-ea36313565b0.png)
 
-
 * A7 Cross Site Scripting (XSS): Cross site scripting
  - 2 What is XSS?
+
+<img width="1164" alt="image" src="https://user-images.githubusercontent.com/22190595/233364219-b30f1f70-3675-400c-9a39-cadf92e7cb2e.png">
+
+
  - 7 Try It! Reflected XSS
 
 * A8:2013 Request Forgeries
